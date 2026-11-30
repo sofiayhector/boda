@@ -20,7 +20,7 @@
 
         <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Great+Vibes&family=Open+Sans:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400;1,700&display=swap" rel="stylesheet">
 
-        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24..48,200..400,0,0&icon_names=bedtime,checkroom,church,door_open,event,history_edu,hotel,location_on,mail,redeem,volume_off,volume_up&display=block" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24..48,200..400,0,0&icon_names=bedtime,checkroom,church,door_open,event,history_edu,location_on,mail,redeem&display=block" rel="stylesheet">
 
         <link rel="stylesheet" type="text/css" href="css/vendor/lightbox.min.css">
 
@@ -36,7 +36,7 @@
 
         <link rel="stylesheet" type="text/css" href="css/main.css">
 
-        <link rel="stylesheet" type="text/css" href="css/lp-hero.css?v=20261126e">
+        <link rel="stylesheet" type="text/css" href="css/lp-hero.css">
     </head>
 
     <body class="lp-page">
@@ -81,41 +81,24 @@
 
                         <div class="lp__shine" aria-hidden="true"></div>
 
-                        <!-- music toggle over the docked record's label (bgMusic() in main.js) -->
-                        <button class="lp__sound" type="button" aria-label="Pausar música">
-                            <span class="material-symbols-rounded" aria-hidden="true">volume_up</span>
-                        </button>
-
-                        <!-- section icons, in page order from the top of the ring (254deg) down to 166deg, 22deg apart -->
+                        <!-- section icons, in page order from the top of the ring (246deg) down to 168deg, 26deg apart -->
                         <nav class="lp__nav" id="lp-nav" aria-label="Menú principal">
-                            <a class="lp__nav-item" href="#events" style="--a: 254deg">
+                            <a class="lp__nav-item" href="#events" style="--a: 246deg">
                                 <span class="material-symbols-rounded" aria-hidden="true">event</span>
                                 <span class="lp__nav-label">Itinerario</span>
                             </a>
 
-                            <a class="lp__nav-item" href="#hotels" style="--a: 232deg">
-                                <span class="material-symbols-rounded" aria-hidden="true">hotel</span>
-                                <span class="lp__nav-label">Hospedaje</span>
-                            </a>
-
-                            <a class="lp__nav-item" href="#dresscode" style="--a: 210deg">
+                            <a class="lp__nav-item" href="#dresscode" style="--a: 220deg">
                                 <span class="material-symbols-rounded" aria-hidden="true">checkroom</span>
                                 <span class="lp__nav-label">Vestimenta</span>
                             </a>
 
-                            <a class="lp__nav-item" href="#gifts" style="--a: 188deg">
-                                <!-- same gift box line icon as the Amazon card in #gifts -->
-                                <svg class="lp__nav-svg" viewBox="0 0 48 48" aria-hidden="true">
-                                    <rect x="8" y="17" width="32" height="7" rx="1"/>
-                                    <path d="M11 24 V41 H37 V24"/>
-                                    <path d="M24 17 V41"/>
-                                    <path d="M24 17 C20 10 13 11 15.5 15 C17 18 22 17.5 24 17 Z"/>
-                                    <path d="M24 17 C28 10 35 11 32.5 15 C31 18 26 17.5 24 17 Z"/>
-                                </svg>
+                            <a class="lp__nav-item" href="#gifts" style="--a: 194deg">
+                                <span class="material-symbols-rounded" aria-hidden="true">redeem</span>
                                 <span class="lp__nav-label">Regalos</span>
                             </a>
 
-                            <a class="lp__nav-item" href="#invitation" style="--a: 166deg">
+                            <a class="lp__nav-item" href="#invitation" style="--a: 168deg">
                                 <span class="material-symbols-rounded" aria-hidden="true">mail</span>
                                 <span class="lp__nav-label">Asistencia</span>
                             </a>
@@ -142,6 +125,8 @@
                 <!-- Floral corners (hydrangeas, from the couple's reference): top left at the
                      start of the card, bottom right at its end; inside the card so its
                      rounded corners trim them -->
+                <img class="card-floral card-floral--tl" src="images/floral-corner-tl.webp" alt="" aria-hidden="true">
+                <img class="card-floral card-floral--br" src="images/floral-corner-br.webp" alt="" aria-hidden="true">
 
                 <!-- Section About-us -->
 
@@ -349,7 +334,7 @@
                                 <span class="wed-timeline__icon material-symbols-rounded" aria-hidden="true">door_open</span>
                                 <div class="wed-timeline__text">
                                     <span class="wed-timeline__time">8:00 PM</span>
-                                    <span class="wed-timeline__name">Recepción</span>
+                                    <span class="wed-timeline__name">Se abre el salón</span>
 
                                     <!-- Venue: place, address and a Google Maps link -->
                                     <div class="wed-timeline__venue">
@@ -435,15 +420,15 @@
                         <div class="row g-4 justify-content-center hotel-list">
                             <div class="col-12 col-md-6 col-lg-5">
                                 <article class="hotel-card">
-                                    <img class="hotel-card__photo" src="images/hotel-safi-metropolitan.jpg" alt="Torres de Hotel SAFI Metropolitan con la sierra al fondo" width="738" height="1200" loading="lazy" decoding="async">
+                                    <img class="hotel-card__photo" src="images/hotel-safi-metropolitan.jpg" alt="Torres de Hotel SAFI Metropolitan en Valle Oriente" width="435" height="345" loading="lazy" decoding="async">
 
                                     <div class="hotel-card__body">
                                         <span class="hotel-card__tag">Donde celebraremos</span>
                                         <h3 class="hotel-card__name">Hotel SAFI Metropolitan</h3>
                                         <p class="hotel-card__address">Av. Lázaro Cárdenas 2400, Valle Oriente,<br>San Pedro Garza García, N.L.</p>
 
-                                        <a class="gift-btn" href="https://maps.app.goo.gl/Dd2LXDzYj6cPdhCb8" target="_blank" rel="noopener">
-                                            <span class="gift-btn__label">Ver ubicación</span>
+                                        <a class="gift-btn" href="https://reservations.safihotel.com/royal-luxury-metropolitan/book/dates-of-stay?groupID=5578742" target="_blank" rel="noopener">
+                                            <span class="gift-btn__label">Reserva aquí</span>
                                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                                         </a>
                                     </div>
@@ -452,15 +437,15 @@
 
                             <div class="col-12 col-md-6 col-lg-5">
                                 <article class="hotel-card">
-                                    <img class="hotel-card__photo" src="images/hotel-safi-valle.jpg" alt="Fachada de Hotel SAFI Valle frente a sus torres" width="510" height="640" loading="lazy" decoding="async">
+                                    <img class="hotel-card__photo" src="images/hotel-safi-valle.jpg" alt="Fachada de Hotel SAFI Valle" width="424" height="348" loading="lazy" decoding="async">
 
                                     <div class="hotel-card__body">
                                         <span class="hotel-card__tag">Conectado con el Metropolitan</span>
                                         <h3 class="hotel-card__name">Hotel SAFI Valle</h3>
                                         <p class="hotel-card__address">Av. Diego Rivera 555, Valle Oriente,<br>San Pedro Garza García, N.L.</p>
 
-                                        <a class="gift-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+SAFI+Valle+Av.+Diego+Rivera+555+San+Pedro+Garza+Garcia" target="_blank" rel="noopener">
-                                            <span class="gift-btn__label">Ver ubicación</span>
+                                        <a class="gift-btn" href="https://reservations.safihotel.com/royal-luxury-valle/book/dates-of-stay?groupID=5578744" target="_blank" rel="noopener">
+                                            <span class="gift-btn__label">Reserva aquí</span>
                                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                                         </a>
                                     </div>
@@ -474,13 +459,23 @@
                             <p class="hotel-booking__code" aria-label="Clave de convenio: cero, E, E, J">0EEJ</p>
                             <p class="hotel-booking__spell">cero · E · E · J</p>
 
-                            <p class="hotel-booking__how">Menciónala al reservar en línea o con la Central de Reservaciones:</p>
+                            <p class="hotel-booking__how">Menciónala al reservar por llamada telefónica:</p>
 
                             <p class="hotel-booking__phones">
                                 <a href="tel:+528181007080">81 8100 7080</a>
                                 <span aria-hidden="true">·</span>
                                 <a href="tel:+528183997000">81 8399 7000</a>
                             </p>
+                            <p class="hotel-booking__how_under_section">Horarios de atención de 10:00 am a 7:00 pm</p>
+                            <p class="hotel-booking__how_under_section">Reservas solo por WhatsApp, por escrito, aquí:</p>
+
+                            <!-- same pill as the RSVP button, smaller; whatsappRsvp() builds its link -->
+                            <a class="btn d-inline-flex align-items-center gap-2 rsvp-whatsapp__button hotel-booking__wa" href="https://wa.me/528119749306" target="_blank" rel="noopener"
+                               data-phone="528119749306"
+                               data-message="¡Hola! Quisiera reservar una habitación para la boda de Sofía &amp; Héctor con la clave de convenio 0EEJ.">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                                Reservar habitación
+                            </a>
 
                             <p class="hotel-booking__note">Tarifa disponible hasta el 3 de febrero de 2027</p>
                         </div>
@@ -493,9 +488,9 @@
                     <div class="container">
                         <div class="row">
                             <div class="col-12 text-center heading">
-                                <h2>Código de vestimenta</h2>
+                                <span>Código de vestimenta</span>
 
-                                <span>Vestimenta formal</span>
+                                <h2>Vestimenta formal</h2>
                             </div>
                         </div>
 
@@ -550,7 +545,7 @@
 
                         <!-- colors to avoid, for both: crossed-out chips -->
                         <div class="dress-avoid-block">
-                            <p class="dress-col__avoid">Te pedimos evitar usar traje o vestido de los siguientes colores:</p>
+                            <p class="dress-col__avoid">Les pedimos a hombres y mujeres evitar usar traje o vestido de los siguientes colores:</p>
 
                             <ul class="dress-avoid" aria-label="Colores a evitar: blanco, marfil y crema">
                                 <li class="dress-avoid__item">
@@ -592,7 +587,7 @@
                                 <path d="M8.8 8.8 L39.2 39.2"/>
                             </svg>
 
-                            <p class="dress-kids__text">Queremos mucho a tus pequeños; sin embargo, esta noche está reservada <strong class="dress-kids__adults">solo para adultos</strong>. Agradecemos tu comprensión.</p>
+                            <p class="dress-kids__text">Queremos mucho a sus pequeños; sin embargo, esta noche está reservada <strong class="dress-kids__adults">solo para adultos</strong>. Agradecemos tu comprensión.</p>
                         </div>
                     </div>
                 </section>
@@ -603,16 +598,18 @@
                     <div class="container">
                         <div class="row">
                             <div class="col-12 text-center heading">
-                                <h2>Mesa de regalos</h2>
+                                <span>Mesa de regalos</span>
 
-                                <p class="gift-intro">Tu presencia es el regalo más bonito que podemos recibir. Si además quieres regalarnos algo, aquí te dejamos un par de opciones para ser parte de esta nueva etapa que comenzamos juntos.</p>
+                                <h2>Regalos</h2>
+
+                                <p class="gift-intro">Tu presencia es el regalo más bonito que podemos recibir. Si además deseas tener un detalle con nosotros, aquí te compartimos algunas opciones.</p>
                             </div>
                         </div>
 
                         <!-- Two option cards: Amazon and a bank transfer (styles in lp-hero.css) -->
                         <div class="row g-4 justify-content-center gift-list">
-                            <div class="col-10 col-sm-8 col-md-5 col-lg-4">
-                                <article class="gift-card gift-card--compact">
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <article class="gift-card">
                                     <!-- Gift box: line icon (lid, box, ribbon and bow) -->
                                     <svg class="gift-card__icon" viewBox="0 0 48 48" aria-hidden="true">
                                         <rect x="8" y="17" width="32" height="7" rx="1"/>
@@ -634,8 +631,8 @@
                                 </article>
                             </div>
 
-                            <div class="col-10 col-sm-8 col-md-5 col-lg-4">
-                                <article class="gift-card gift-card--compact">
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <article class="gift-card">
                                     <!-- Bank: line icon (pediment, columns and steps) -->
                                     <svg class="gift-card__icon" viewBox="0 0 48 48" aria-hidden="true">
                                         <path d="M7 17 L24 7 L41 17 Z"/>
@@ -645,20 +642,22 @@
                                         <path d="M9 37.5 H39 M7 41 H41"/>
                                     </svg>
 
+                                    <span class="gift-card__store">Transferencia</span>
                                     <h3 class="gift-card__title">Transferencia bancaria</h3>
 
+                                    <!-- TODO: real bank, account holder and 18-digit CLABE -->
                                     <dl class="gift-card__details">
                                         <div class="gift-card__row">
                                             <dt>Banco</dt>
-                                            <dd>BBVA</dd>
+                                            <dd>—</dd>
                                         </div>
                                         <div class="gift-card__row">
                                             <dt>Titular</dt>
-                                            <dd>Sofía Herrera Diliz</dd>
+                                            <dd>Sofía —</dd>
                                         </div>
                                         <div class="gift-card__row">
                                             <dt>CLABE</dt>
-                                            <dd class="gift-card__clabe" id="gift-clabe">0125 8001 5546 022045</dd>
+                                            <dd class="gift-card__clabe" id="gift-clabe">000 000 0000 0000 0000</dd>
                                         </div>
                                     </dl>
 
@@ -684,7 +683,7 @@
                             <div class="col-12 text-center heading">
                                 <h2>Confirma tu asistencia</h2>
 
-                                <p class="rsvp-intro">Tu compañía hará este día aún más especial. Por favor, confírmanos si podrás acompañarnos.</p>
+                                <p>Tu compañía hará este día aún más especial. Por favor, confírmanos si podrás acompañarnos.</p>
                             </div>
                         </div>
 
@@ -696,11 +695,11 @@
                                     <div class="rsvp-whatsapp text-center">
                                         <h3 class="invitation_heading">¿Nos acompañarás en nuestra boda?</h3>
 
-                                        <p class="rsvp-whatsapp__text">Avísanos por WhatsApp, solo toma un segundo.</p>
+                                        <p class="mb-4">Avísanos por WhatsApp, solo toma un segundo.</p>
 
                                         <a class="btn btn-primary btn-lg d-inline-flex align-items-center gap-2 rsvp-whatsapp__button" href="https://wa.me/" target="_blank" rel="noopener"
-                                           data-phone="528134781923"
-                                           data-message="¡Hola! 👋&#10;Escribo para confirmar mi asistencia a la boda de Sofía &amp; Héctor el sábado 27 de febrero de 2027. 🤍&#10;✍️ *Mi nombre completo es:* ">
+                                           data-phone="52XXXXXXXXXX"
+                                           data-message="¡Hola! Confirmo mi asistencia a la boda de Sofía &amp; Héctor el 27 de febrero de 2027.">
                                             <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
                                             Confirmar asistencia
                                         </a>
@@ -729,20 +728,10 @@
                                 </div>
                             </figure>
                         </div>
-
-                        <!-- Closing line under the polaroids -->
-                        <div class="rsvp-closing">
-                            <p class="rsvp-closing__title">¡Te esperamos!</p>
-                            <span class="rsvp-closing__logo" role="img" aria-label="Sofía &amp; Héctor"></span>
-                        </div>
                     </div>
                 </section>
             </div>
         </div>
-
-        <!-- background song: starts once the opened record docks (bgMusic() in main.js).
-             data-volume: 0 (silent) to 1 (full) -->
-        <audio id="bg-music" src="audio/cancion.mp3" preload="auto" loop data-volume="0.4"></audio>
 
         <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
 
@@ -762,6 +751,6 @@
 
         <script src="js/libs/jquery.waypoints.min.js"></script>
 
-        <script src="js/main.js?v=20261126e"></script>
+        <script src="js/main.js"></script>
     </body>
 </html>
