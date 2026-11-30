@@ -1,14 +1,44 @@
 (function () {
     'use strict';
 
-    $(window).on('load', function () {
-        $('.loader').delay(600).fadeOut('slow');
-        setTimeout(function () {
-            $('.cover .display-tc').addClass('fade-in-up');
-            // the record peeks out of the LP sleeve and starts hopping
-            $('.lp').addClass('is-ready');
-        }, 800);
+    // Loader: hides as soon as the first screen's images (sleeve photo, logo,
+    // record label) are ready, without waiting for the rest of the page; the
+    // window load event and a 4s timeout are fallbacks.
+    var showCover = (function () {
+        var done = false;
+        return function () {
+            if (done) {
+                return;
+            }
+            done = true;
+            $('.loader').fadeOut(300);
+            setTimeout(function () {
+                $('.cover .display-tc').addClass('fade-in-up');
+                // the record peeks out of the LP sleeve and starts hopping
+                $('.lp').addClass('is-ready');
+            }, 300);
+        };
+    })();
+
+    var whenReady = function (img) {
+        if (img.complete) {
+            return Promise.resolve();
+        }
+        return new Promise(function (resolve) {
+            img.addEventListener('load', resolve, { once: true });
+            img.addEventListener('error', resolve, { once: true });
+        });
+    };
+
+    document.addEventListener('DOMContentLoaded', function () {
+        var imgs = Array.prototype.slice.call(document.querySelectorAll('.lp__cover, .mono__mark'));
+        var label = new Image();
+        label.src = 'images/lp-label.jpg';
+        imgs.push(label);
+        Promise.all(imgs.map(whenReady)).then(showCover);
     });
+    $(window).on('load', showCover);
+    setTimeout(showCover, 4000);
 
     // Side navigation pill
     document.addEventListener('DOMContentLoaded', function () {

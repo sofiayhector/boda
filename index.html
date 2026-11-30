@@ -36,7 +36,7 @@
 
         <link rel="stylesheet" type="text/css" href="css/main.css">
 
-        <link rel="stylesheet" type="text/css" href="css/lp-hero.css?v=20261130a">
+        <link rel="stylesheet" type="text/css" href="css/lp-hero.css?v=20261130b">
     </head>
 
     <body class="lp-page">
@@ -55,7 +55,7 @@
 
                     <div class="lp__sleeve">
                         <div class="lp__print">
-                            <img class="lp__cover" src="images/lp-cover.jpg" alt="Sofía y Héctor">
+                            <img class="lp__cover" src="images/lp-cover.jpg" fetchpriority="high" alt="Sofía y Héctor">
 
                             <!-- Monogram: S & H and the date (component .mono, see lp-hero.css). The names
                                  are not shown on the sleeve; the h1 stays for screen readers and search. -->
@@ -172,8 +172,8 @@
                         <!-- phones: a crop that starts just below the couple's feet -->
                         <source media="(max-width: 767px)" srcset="images/photo-band-portrait.jpg">
                         <img class="photo-band__img" src="images/photo-band.jpg"
-                             srcset="images/photo-band-sm.jpg 1000w, images/photo-band.jpg 2000w" sizes="100vw"
-                             alt="Sofía y Héctor besándose en el bosque" width="2000" height="1333" loading="lazy" decoding="async">
+                             srcset="images/photo-band-sm.jpg 1000w, images/photo-band.jpg 1600w" sizes="100vw"
+                             alt="Sofía y Héctor besándose en el bosque" width="1600" height="1066" loading="lazy" decoding="async">
                     </picture>
                 </div>
 
@@ -201,7 +201,7 @@
                                 </p>
                             </div>
 
-                            <img class="couple-drawing" src="images/couple-drawing.png" alt="Dibujo de los novios abrazados, ella con velo y él con un ramo" width="518" height="889" loading="lazy" decoding="async">
+                            <img class="couple-drawing" src="images/couple-drawing.png" alt="Dibujo de los novios abrazados, ella con velo y él con un ramo" width="210" height="360" loading="lazy" decoding="async">
 
                             <div class="parents-side parents-side--groom">
                                 <h3>Padres del novio</h3>
@@ -435,7 +435,7 @@
                         <div class="row g-4 justify-content-center hotel-list">
                             <div class="col-12 col-md-6 col-lg-5">
                                 <article class="hotel-card">
-                                    <img class="hotel-card__photo" src="images/hotel-safi-metropolitan.jpg" alt="Torres de Hotel SAFI Metropolitan con la sierra al fondo" width="738" height="1200" loading="lazy" decoding="async">
+                                    <img class="hotel-card__photo" src="images/hotel-safi-metropolitan.jpg" alt="Torres de Hotel SAFI Metropolitan con la sierra al fondo" width="738" height="492" loading="lazy" decoding="async">
 
                                     <div class="hotel-card__body">
                                         <span class="hotel-card__tag">Donde celebraremos</span>
@@ -452,7 +452,7 @@
 
                             <div class="col-12 col-md-6 col-lg-5">
                                 <article class="hotel-card">
-                                    <img class="hotel-card__photo" src="images/hotel-safi-valle.jpg" alt="Fachada de Hotel SAFI Valle frente a sus torres" width="510" height="640" loading="lazy" decoding="async">
+                                    <img class="hotel-card__photo" src="images/hotel-safi-valle.jpg" alt="Fachada de Hotel SAFI Valle frente a sus torres" width="510" height="340" loading="lazy" decoding="async">
 
                                     <div class="hotel-card__body">
                                         <span class="hotel-card__tag">Conectado con el Metropolitan</span>
@@ -723,19 +723,19 @@
                         <div class="polaroid-row">
                             <figure class="polaroid polaroid--1">
                                 <div class="polaroid__frame">
-                                    <img class="polaroid__photo" src="images/polaroid-photo.jpg" alt="Sofía y Héctor riendo, frente con frente" width="900" height="900" loading="lazy" decoding="async">
+                                    <img class="polaroid__photo" src="images/polaroid-photo.jpg" alt="Sofía y Héctor riendo, frente con frente" width="640" height="640" loading="lazy" decoding="async">
                                 </div>
                             </figure>
 
                             <figure class="polaroid polaroid--2">
                                 <div class="polaroid__frame">
-                                    <img class="polaroid__photo" src="images/polaroid-2.jpg" alt="Sofía y Héctor en el coche, a punto de besarse" width="900" height="900" loading="lazy" decoding="async">
+                                    <img class="polaroid__photo" src="images/polaroid-2.jpg" alt="Sofía y Héctor en el coche, a punto de besarse" width="640" height="640" loading="lazy" decoding="async">
                                 </div>
                             </figure>
 
                             <figure class="polaroid polaroid--3">
                                 <div class="polaroid__frame">
-                                    <img class="polaroid__photo" src="images/polaroid-3.jpg" alt="Sofía y Héctor abrazados en el balcón" width="900" height="900" loading="lazy" decoding="async">
+                                    <img class="polaroid__photo" src="images/polaroid-3.jpg" alt="Sofía y Héctor abrazados en el balcón" width="640" height="640" loading="lazy" decoding="async">
                                 </div>
                             </figure>
                         </div>
@@ -750,9 +750,10 @@
             </div>
         </div>
 
-        <!-- background song: starts once the opened record docks (bgMusic() in main.js).
+        <!-- background song: starts once the opened record docks (bgMusic() in main.js);
+             preload="none" so it only downloads after the tap that opens the record.
              data-volume: 0 (silent) to 1 (full) -->
-        <audio id="bg-music" src="audio/cancion.mp3" preload="auto" loop data-volume="0.4"></audio>
+        <audio id="bg-music" src="audio/cancion.mp3" preload="none" loop data-volume="0.4"></audio>
 
         <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
 
@@ -772,6 +773,6 @@
 
         <script src="js/libs/jquery.waypoints.min.js"></script>
 
-        <script src="js/main.js?v=20261130a"></script>
+        <script src="js/main.js?v=20261130b"></script>
     </body>
 </html>
