@@ -14,29 +14,26 @@
 
         <link rel="icon" type="image/x-icon" href="images/favicon.ico">
 
+        <!-- Google Fonts load without blocking the page (media="print" then "all"
+             once they arrive): on slow or filtering mobile networks the page shows
+             right away with fallback fonts instead of staying blank -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
 
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 
-        <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Great+Vibes&family=Open+Sans:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400;1,700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400;1,700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+        <noscript><link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400;1,700&display=swap" rel="stylesheet"></noscript>
 
-        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24..48,200..400,0,0&icon_names=bedtime,checkroom,church,door_open,event,history_edu,hotel,location_on,mail,redeem,volume_off,volume_up&display=block" rel="stylesheet">
-
-        <link rel="stylesheet" type="text/css" href="css/vendor/lightbox.min.css">
-
-        <link rel="stylesheet" type="text/css" href="css/vendor/owl.carousel.min.css">
-
-        <link rel="stylesheet" type="text/css" href="css/vendor/owl.theme.default.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24..48,200..400,0,0&icon_names=bedtime,checkroom,church,door_open,event,history_edu,hotel,location_on,mail,redeem,volume_off,volume_up&display=block" rel="stylesheet" media="print" onload="this.media='all'; document.documentElement.classList.add('icons-css')">
+        <noscript><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24..48,200..400,0,0&icon_names=bedtime,checkroom,church,door_open,event,history_edu,hotel,location_on,mail,redeem,volume_off,volume_up&display=block" rel="stylesheet"></noscript>
 
         <link rel="stylesheet" type="text/css" href="fonts/fontawesome-6/css/fontawesome.min.css">
 
         <link rel="stylesheet" type="text/css" href="fonts/fontawesome-6/css/all.min.css">
 
-        <link rel="stylesheet" type="text/css" href="css/vendor/motion.min.css">
-
         <link rel="stylesheet" type="text/css" href="css/main.css">
 
-        <link rel="stylesheet" type="text/css" href="css/lp-hero.css?v=20261130b">
+        <link rel="stylesheet" type="text/css" href="css/lp-hero.css?v=20261216b">
     </head>
 
     <body class="lp-page">
@@ -744,24 +741,6 @@
              data-volume: 0 (silent) to 1 (full) -->
         <audio id="bg-music" src="audio/cancion.mp3" preload="none" loop data-volume="0.4"></audio>
 
-        <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
-
-        <script src="js/libs/bootstrap.bundle.min.js"></script>
-
-        <script src="js/libs/parallax.min.js"></script>
-
-        <script src="js/libs/jquery.countTo.js"></script>
-
-        <script src="js/libs/imagesloaded.pkgd.min.js"></script>
-
-        <script src="js/libs/isotope.pkgd.min.js"></script>
-
-        <script src="js/libs/lightbox.min.js"></script>
-
-        <script src="js/libs/owl.carousel.min.js"></script>
-
-        <script src="js/libs/jquery.waypoints.min.js"></script>
-
-        <script src="js/main.js?v=20261130b"></script>
+        <script src="js/main.js?v=20261216b"></script>
     </body>
 </html>

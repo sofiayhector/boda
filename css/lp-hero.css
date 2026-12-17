@@ -2842,3 +2842,32 @@ button.btn-sand {
 .lp__vinyl.is-docked.is-silent .lp__arm-swing {
     transform: rotate(-14deg);
 }
+
+/* Loader: main.js adds .is-hidden once the cover images are ready. If the
+   script never runs (slow or blocked network), the CSS animation hides it
+   anyway after 6s so the page can never stay stuck behind it. */
+.loader {
+    animation: loader-out 0.3s ease 6s forwards;
+}
+
+.loader.is-hidden {
+    animation: loader-out 0.3s ease forwards;
+}
+
+@keyframes loader-out {
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+/* Material icons are ligatures ("event", "hotel"...): until their Google
+   stylesheet arrives (index.html adds .icons-css on load) the words would
+   show as text, so the icons stay invisible, 1em square, until then */
+html:not(.icons-css) .material-symbols-rounded {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    overflow: hidden;
+    visibility: hidden;
+}

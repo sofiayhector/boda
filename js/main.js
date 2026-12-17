@@ -11,11 +11,16 @@
                 return;
             }
             done = true;
-            $('.loader').fadeOut(300);
+            var loader = document.querySelector('.loader');
+            if (loader) {
+                loader.classList.add('is-hidden');
+            }
             setTimeout(function () {
-                $('.cover .display-tc').addClass('fade-in-up');
                 // the record peeks out of the LP sleeve and starts hopping
-                $('.lp').addClass('is-ready');
+                var lp = document.querySelector('.lp');
+                if (lp) {
+                    lp.classList.add('is-ready');
+                }
             }, 300);
         };
     })();
@@ -37,7 +42,7 @@
         imgs.push(label);
         Promise.all(imgs.map(whenReady)).then(showCover);
     });
-    $(window).on('load', showCover);
+    window.addEventListener('load', showCover);
     setTimeout(showCover, 4000);
 
     // Side navigation pill
@@ -563,90 +568,6 @@
         });
     };
 
-    // Content way point
-    var contentWayPoint = function () {
-        var i = 0;
-        $('.animate-box').waypoint(
-            function (direction) {
-                if (
-                    direction === 'down' &&
-                    !$(this.element).hasClass('animated-fast')
-                ) {
-                    i++;
-                    $(this.element).addClass('item-animate');
-                    setTimeout(function () {
-                        $('body .animate-box.item-animate').each(function (k) {
-                            var el = $(this);
-                            setTimeout(
-                                function () {
-                                    var effect = el.data('animate-effect');
-                                    if (effect === 'fade-in') {
-                                        el.addClass('fade-in animated-fast');
-                                    } else if (effect === 'fade-in-left') {
-                                        el.addClass(
-                                            'fade-in-left animated-fast'
-                                        );
-                                    } else if (effect === 'fade-in-right') {
-                                        el.addClass(
-                                            'fade-in-right animated-fast'
-                                        );
-                                    } else {
-                                        el.addClass('fade-in-up animated-fast');
-                                    }
-                                    el.removeClass('item-animate');
-                                },
-                                k * 200,
-                                'easeInOutExpo'
-                            );
-                        });
-                    }, 100);
-                }
-            },
-            { offset: '85%' }
-        );
-    };
-
-    // Testimonials
-    var testimonialCarousel = function () {
-        var owl = $('.owl-carousel-fullwidth');
-        owl.owlCarousel({
-            items: 1,
-            loop: true,
-            margin: 0,
-            responsiveClass: true,
-            nav: false,
-            dots: true,
-            smartSpeed: 800,
-            autoHeight: true,
-        });
-    };
-
-    // Counter
-    var counter = function () {
-        $('.js-counter').countTo({
-            formatter: function (value, options) {
-                return value.toFixed(options.decimals);
-            },
-        });
-    };
-
-    var counterWayPoint = function () {
-        if ($('#counter').length > 0) {
-            $('#counter').waypoint(
-                function (direction) {
-                    if (
-                        direction === 'down' &&
-                        !$(this.element).hasClass('animated')
-                    ) {
-                        setTimeout(counter, 400);
-                        $(this.element).addClass('animated');
-                    }
-                },
-                { offset: '90%' }
-            );
-        }
-    };
-
     // Countdown
     var countdown = function () {
         var countdown = document.querySelector('.countdown');
@@ -718,70 +639,16 @@
         }
     };
 
-    var isotope = function () {
-        var $container = $('.grid');
-
-        $container.imagesLoaded(function () {
-            $container.isotope({
-                // options
-                itemSelector: '.grid-item',
-                percentPosition: true,
-                masonry: {
-                    // use element for option
-                    columnWidth: '.grid-sizer',
-                },
-                getSortData: {
-                    moments: '.moments', // text from querySelector
-                    category: '[data-category]',
-                    weight: function (itemElem) {
-                        // function
-                        var weight = $(itemElem).find('.weight').text();
-                        return parseFloat(weight.replace(/[\(\)]/g, ''));
-                    },
-                },
-            });
-        });
-
-        // filter functions
-        var filterFns = {
-            // show if number is greater than 50
-            numberGreaterThan50: function () {
-                var number = $(this).find('.number').text();
-                return parseInt(number, 10) > 50;
-            },
-            // show if name ends with -ium
-            ium: function () {
-                var name = $(this).find('.name').text();
-                return name.match(/ium$/);
-            },
-        };
-        // bind filter button click
-        $('.filters-button-group').on('click', 'button', function () {
-            var filterValue = $(this).attr('data-filter');
-            // use filterFn if matches value
-            filterValue = filterFns[filterValue] || filterValue;
-            $container.isotope({ filter: filterValue });
-        });
-        // change is-checked class on buttons
-        $('.button-group').each(function (i, buttonGroup) {
-            var $buttonGroup = $(buttonGroup);
-            $buttonGroup.on('click', 'button', function () {
-                $buttonGroup.find('.is-checked').removeClass('is-checked');
-                $(this).addClass('is-checked');
-            });
-        });
-    };
-
-    $(function () {
+    var init = function () {
         lpHero();
-        contentWayPoint();
-        testimonialCarousel();
-        counter();
-        counterWayPoint();
         countdown();
-        isotope();
         whatsappRsvp();
         copyClabe();
         scrollReveal();
-    });
+    };
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+    } else {
+        init();
+    }
 })();
